@@ -1,5 +1,3 @@
-# Version 1.15.x+
-
 A configuration file is available called `playercorpse.json` and contains the following values.
 
 ## Corpses
@@ -36,6 +34,18 @@ Makes corpses available to everyone after N in-game hours.
 How long it takes to collect a corpse in seconds.
 
 **Default:** `1`
+
+### EnableCorpseParticles
+
+Whether to display particles above the corpse or not. Added in 1.16.0
+
+**Default:** `true`
+
+### UseLargeCorpse
+
+Whether to use the large skeleton model or the smaller one. Added in 1.16.0
+
+**Default:** `true`
 
 ## Inventories
 
@@ -129,7 +139,7 @@ Whether a craftable compass to search for corpses nearby is enabled or not.
 
 ### CorpseCompassChunkSearchRadius
 
-Chunk Search Radius for Corpse Compass.
+Chunk Search Radius for Corpse Compass. Added in 1.15.0.
 
 **Default:** `3`
 
